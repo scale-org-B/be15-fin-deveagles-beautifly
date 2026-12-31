@@ -1,0 +1,526 @@
+/*───────────────────────────────────────────────────────────────────────────
+   1. Color Palette
+────────────────────────────────────────────────────────────────────────────*/
+:root {
+  /* Neutral */
+  --color-neutral-dark: #1f1f1f;
+  --color-neutral-white: #ffffff;
+
+  /* Gray */
+  --color-gray-25: #fcfcfd;
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-400: #9ca3af;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #111827;
+
+  /* Error */
+  --color-error-50: #fef2f2;
+  --color-error-100: #fee2e2;
+  --color-error-200: #fecaca;
+  --color-error-300: #dc2626;
+  --color-error-400: #991b1b;
+  --color-error-500: #7f1d1d;
+  --color-error-600: #450a0a;
+
+  /* Info */
+  --color-info-50: #ffffff;
+  --color-info-100: #fafafa;
+  --color-info-200: #f7f7f7;
+  --color-info-300: #f3f3f3;
+  --color-info-400: #efefef;
+  --color-info-500: #f5f5f5;
+  --color-info-600: #e5e5e5;
+
+  /* Warning */
+  --color-warning-50: #fffbeb;
+  --color-warning-100: #fef3c7;
+  --color-warning-200: #fde68a;
+  --color-warning-300: #f59e0b;
+  --color-warning-400: #92400e;
+  --color-warning-500: #78350f;
+  --color-warning-600: #451a03;
+
+  /* Success */
+  --color-success-50: #e1fafb;
+  --color-success-100: #b5f0f3;
+  --color-success-200: #86e6eb;
+  --color-success-300: #57dce3;
+  --color-success-400: #29d2db;
+  --color-success-500: #3fc1c9;
+  --color-success-600: #2ba8b0;
+
+  /* Primary */
+  --color-primary-50: #e8ecf1;
+  --color-primary-100: #c2cbd9;
+  --color-primary-200: #a1adc6;
+  --color-primary-300: #7e8caa;
+  --color-primary-400: #5e6f91;
+  --color-primary-500: #364f6b;
+  --color-primary-600: #2d4157;
+  --color-primary-dark: #1a2331;
+  --color-primary-main: #364f6b;
+
+  /* Text Colors */
+  --color-text-primary: #1f1f1f;
+  --color-text-secondary: #6b7280;
+
+  /* Background Colors */
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #f9fafb;
+
+  /* Secondary */
+  --color-secondary-50: #ffe7ed;
+  --color-secondary-100: #ffb3c6;
+  --color-secondary-200: #ff8eaa;
+  --color-secondary-300: #ff6b91;
+  --color-secondary-400: #ff4778;
+  --color-secondary-500: #e8466f;
+  --color-secondary-main: #fc5185;
+}
+
+/*───────────────────────────────────────────────────────────────────────────
+     2. Typography
+  ────────────────────────────────────────────────────────────────────────────*/
+/* Base font family */
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  color: var(--color-neutral-dark);
+}
+
+/* Screen Title */
+.font-screen-title {
+  font-size: 36px;
+  line-height: 46.8px;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: none;
+}
+
+/* Section Title */
+.font-section-title {
+  font-size: 24px;
+  line-height: 31.2px;
+  font-weight: 700;
+}
+
+/* Section Inner Title */
+.font-section-inner {
+  font-size: 16px;
+  line-height: 20.8px;
+  font-weight: 700;
+}
+
+/* Body */
+.font-body {
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 400;
+}
+
+/* One Liner Regular */
+.font-one-liner {
+  font-size: 14px;
+  line-height: 16px;
+  font-weight: 400;
+}
+
+/* One Liner Semibold */
+.font-one-liner-semibold {
+  font-size: 14px;
+  line-height: 16px;
+  font-weight: 700;
+}
+
+/* Small Regular */
+.font-small {
+  font-size: 12px;
+  line-height: 15.6px;
+  font-weight: 400;
+}
+
+/* Small Semibold */
+.font-small-semibold {
+  font-size: 12px;
+  line-height: 15.6px;
+  font-weight: 700;
+}
+
+/* Extra Small Semibold */
+.font-xs-semibold {
+  font-size: 10px;
+  line-height: 10px;
+  font-weight: 700;
+}
+
+/*───────────────────────────────────────────────────────────────────────────
+   3. Text Color Utilities
+────────────────────────────────────────────────────────────────────────────*/
+/* 흰색 텍스트 */
+.text-white {
+  color: var(--color-neutral-white) !important;
+}
+
+/* 어두운 텍스트 */
+.text-dark {
+  color: var(--color-neutral-dark) !important;
+}
+
+/* Primary 색상 */
+.text-primary-main {
+  color: var(--color-primary-main) !important;
+}
+.text-primary-50 {
+  color: var(--color-primary-50) !important;
+}
+.text-primary-100 {
+  color: var(--color-primary-100) !important;
+}
+.text-primary-200 {
+  color: var(--color-primary-200) !important;
+}
+.text-primary-300 {
+  color: var(--color-primary-300) !important;
+}
+.text-primary-400 {
+  color: var(--color-primary-400) !important;
+}
+.text-primary-500 {
+  color: var(--color-primary-500) !important;
+}
+
+/* Secondary 색상 */
+.text-secondary-main {
+  color: var(--color-secondary-main) !important;
+}
+.text-secondary-50 {
+  color: var(--color-secondary-50) !important;
+}
+.text-secondary-100 {
+  color: var(--color-secondary-100) !important;
+}
+.text-secondary-200 {
+  color: var(--color-secondary-200) !important;
+}
+.text-secondary-300 {
+  color: var(--color-secondary-300) !important;
+}
+.text-secondary-400 {
+  color: var(--color-secondary-400) !important;
+}
+.text-secondary-500 {
+  color: var(--color-secondary-500) !important;
+}
+
+/* Gray 색상 */
+.text-gray-50 {
+  color: var(--color-gray-50) !important;
+}
+.text-gray-100 {
+  color: var(--color-gray-100) !important;
+}
+.text-gray-200 {
+  color: var(--color-gray-200) !important;
+}
+.text-gray-300 {
+  color: var(--color-gray-300) !important;
+}
+.text-gray-400 {
+  color: var(--color-gray-400) !important;
+}
+.text-gray-500 {
+  color: var(--color-gray-500) !important;
+}
+.text-gray-600 {
+  color: var(--color-gray-600) !important;
+}
+.text-gray-700 {
+  color: var(--color-gray-700) !important;
+}
+.text-gray-800 {
+  color: var(--color-gray-800) !important;
+}
+.text-gray-900 {
+  color: var(--color-gray-900) !important;
+}
+
+/* Error 색상 */
+.text-error-50 {
+  color: var(--color-error-50) !important;
+}
+.text-error-100 {
+  color: var(--color-error-100) !important;
+}
+.text-error-200 {
+  color: var(--color-error-200) !important;
+}
+.text-error-300 {
+  color: var(--color-error-300) !important;
+}
+.text-error-400 {
+  color: var(--color-error-400) !important;
+}
+.text-error-500 {
+  color: var(--color-error-500) !important;
+}
+.text-error-600 {
+  color: var(--color-error-600) !important;
+}
+
+/* Success 색상 */
+.text-success-50 {
+  color: var(--color-success-50) !important;
+}
+.text-success-100 {
+  color: var(--color-success-100) !important;
+}
+.text-success-200 {
+  color: var(--color-success-200) !important;
+}
+.text-success-300 {
+  color: var(--color-success-300) !important;
+}
+.text-success-400 {
+  color: var(--color-success-400) !important;
+}
+.text-success-500 {
+  color: var(--color-success-500) !important;
+}
+
+/* Warning 색상 */
+.text-warning-50 {
+  color: var(--color-warning-50) !important;
+}
+.text-warning-100 {
+  color: var(--color-warning-100) !important;
+}
+.text-warning-200 {
+  color: var(--color-warning-200) !important;
+}
+.text-warning-300 {
+  color: var(--color-warning-300) !important;
+}
+.text-warning-400 {
+  color: var(--color-warning-400) !important;
+}
+.text-warning-500 {
+  color: var(--color-warning-500) !important;
+}
+.text-warning-600 {
+  color: var(--color-warning-600) !important;
+}
+
+/* Info 색상 */
+.text-info-50 {
+  color: var(--color-info-50) !important;
+}
+.text-info-100 {
+  color: var(--color-info-100) !important;
+}
+.text-info-200 {
+  color: var(--color-info-200) !important;
+}
+.text-info-300 {
+  color: var(--color-info-300) !important;
+}
+.text-info-400 {
+  color: var(--color-info-400) !important;
+}
+.text-info-500 {
+  color: var(--color-info-500) !important;
+}
+.text-info-600 {
+  color: var(--color-info-600) !important;
+}
+
+/*───────────────────────────────────────────────────────────────────────────
+   4. Background Color Utilities
+────────────────────────────────────────────────────────────────────────────*/
+/* Primary 배경색 */
+.bg-primary-main {
+  background-color: var(--color-primary-main) !important;
+}
+.bg-primary-50 {
+  background-color: var(--color-primary-50) !important;
+}
+.bg-primary-100 {
+  background-color: var(--color-primary-100) !important;
+}
+.bg-primary-200 {
+  background-color: var(--color-primary-200) !important;
+}
+.bg-primary-300 {
+  background-color: var(--color-primary-300) !important;
+}
+.bg-primary-400 {
+  background-color: var(--color-primary-400) !important;
+}
+.bg-primary-500 {
+  background-color: var(--color-primary-500) !important;
+}
+
+/* Secondary 배경색 */
+.bg-secondary-main {
+  background-color: var(--color-secondary-main) !important;
+}
+.bg-secondary-50 {
+  background-color: var(--color-secondary-50) !important;
+}
+.bg-secondary-100 {
+  background-color: var(--color-secondary-100) !important;
+}
+.bg-secondary-200 {
+  background-color: var(--color-secondary-200) !important;
+}
+.bg-secondary-300 {
+  background-color: var(--color-secondary-300) !important;
+}
+.bg-secondary-400 {
+  background-color: var(--color-secondary-400) !important;
+}
+.bg-secondary-500 {
+  background-color: var(--color-secondary-500) !important;
+}
+
+/* Gray 배경색 */
+.bg-gray-50 {
+  background-color: var(--color-gray-50) !important;
+}
+.bg-gray-100 {
+  background-color: var(--color-gray-100) !important;
+}
+.bg-gray-200 {
+  background-color: var(--color-gray-200) !important;
+}
+.bg-gray-300 {
+  background-color: var(--color-gray-300) !important;
+}
+.bg-gray-400 {
+  background-color: var(--color-gray-400) !important;
+}
+.bg-gray-500 {
+  background-color: var(--color-gray-500) !important;
+}
+.bg-gray-600 {
+  background-color: var(--color-gray-600) !important;
+}
+.bg-gray-700 {
+  background-color: var(--color-gray-700) !important;
+}
+.bg-gray-800 {
+  background-color: var(--color-gray-800) !important;
+}
+.bg-gray-900 {
+  background-color: var(--color-gray-900) !important;
+}
+
+/* Error 배경색 */
+.bg-error-50 {
+  background-color: var(--color-error-50) !important;
+}
+.bg-error-100 {
+  background-color: var(--color-error-100) !important;
+}
+.bg-error-200 {
+  background-color: var(--color-error-200) !important;
+}
+.bg-error-300 {
+  background-color: var(--color-error-300) !important;
+}
+.bg-error-400 {
+  background-color: var(--color-error-400) !important;
+}
+.bg-error-500 {
+  background-color: var(--color-error-500) !important;
+}
+.bg-error-600 {
+  background-color: var(--color-error-600) !important;
+}
+
+/* Success 배경색 */
+.bg-success-50 {
+  background-color: var(--color-success-50) !important;
+}
+.bg-success-100 {
+  background-color: var(--color-success-100) !important;
+}
+.bg-success-200 {
+  background-color: var(--color-success-200) !important;
+}
+.bg-success-300 {
+  background-color: var(--color-success-300) !important;
+}
+.bg-success-400 {
+  background-color: var(--color-success-400) !important;
+}
+.bg-success-500 {
+  background-color: var(--color-success-500) !important;
+}
+
+/* Warning 배경색 */
+.bg-warning-50 {
+  background-color: var(--color-warning-50) !important;
+}
+.bg-warning-100 {
+  background-color: var(--color-warning-100) !important;
+}
+.bg-warning-200 {
+  background-color: var(--color-warning-200) !important;
+}
+.bg-warning-300 {
+  background-color: var(--color-warning-300) !important;
+}
+.bg-warning-400 {
+  background-color: var(--color-warning-400) !important;
+}
+.bg-warning-500 {
+  background-color: var(--color-warning-500) !important;
+}
+.bg-warning-600 {
+  background-color: var(--color-warning-600) !important;
+}
+
+/* Info 배경색 */
+.bg-info-50 {
+  background-color: var(--color-info-50) !important;
+}
+.bg-info-100 {
+  background-color: var(--color-info-100) !important;
+}
+.bg-info-200 {
+  background-color: var(--color-info-200) !important;
+}
+.bg-info-300 {
+  background-color: var(--color-info-300) !important;
+}
+.bg-info-400 {
+  background-color: var(--color-info-400) !important;
+}
+.bg-info-500 {
+  background-color: var(--color-info-500) !important;
+}
+.bg-info-600 {
+  background-color: var(--color-info-600) !important;
+}
+
+/* Neutral 배경색 */
+.bg-white {
+  background-color: var(--color-neutral-white) !important;
+}
+.bg-dark {
+  background-color: var(--color-neutral-dark) !important;
+}
+
+/*───────────────────────────────────────────────────────────────────────────
+     5. Effects
+  ────────────────────────────────────────────────────────────────────────────*/
+/* Drop shadow utility */
+.shadow-drop {
+  /* x-offset: 0px; y-offset: 8px; blur: 40px; spread: -10px; color: rgba(0,0,0,0.08) */
+  box-shadow: 0 8px 40px -10px rgba(0, 0, 0, 0.08);
+}
